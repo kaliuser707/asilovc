@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazliddin Umarkulov | Matrix Portfolio</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body class="lang-uz">
+
+  <!-- NUDOT STYLE PARTICLE TRAIL CANVAS -->
+  <canvas id="cursor-canvas"></canvas>
+
+  <!-- 3D MATRIX CANVAS -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- SIDEBAR NAVIGATION -->
+  <aside class="sidebar">
+    <a href="#hero" class="sb-logo">
+      <div class="sb-logo-top">Fazliddin <em>Umarkulov</em></div>
+      <div class="sb-logo-sub">Creative Tech · 2026</div>
+    </a>
+
+    <div class="sb-lang">
+      <button class="lb active" onclick="setLang('uz')">UZ</button>
+      <button class="lb" onclick="setLang('ru')">RU</button>
+      <button class="lb" onclick="setLang('en')">EN</button>
+    </div>
+
+    <nav class="sb-nav">
+      <a href="#hero" class="nav-link active" data-target="hero"><i class="fa-solid fa-compass"></i> <span data-lang="uz">Koinot</span><span data-lang="ru">Вселенная</span><span data-lang="en">Universe</span></a>
+      <a href="#about" class="nav-link" data-target="about"><i class="fa-solid fa-user-shield"></i> <span data-lang="uz">Shaxsiyat</span><span data-lang="ru">Личность</span><span data-lang="en">Identity</span></a>
+      <a href="#skills" class="nav-link" data-target="skills"><i class="fa-solid fa-terminal"></i> <span data-lang="uz">Terminal</span><span data-lang="ru">Терминал</span><span data-lang="en">Terminal</span></a>
+      <a href="#projects" class="nav-link" data-target="projects"><i class="fa-solid fa-folder-open"></i> <span data-lang="uz">Arxivlar</span><span data-lang="ru">Архивы</span><span data-lang="en">Archives</span></a>
+      <a href="#advantages" class="nav-link" data-target="advantages"><i class="fa-solid fa-star"></i> <span data-lang="uz">Ustunliklar</span><span data-lang="ru">Преимущества</span><span data-lang="en">Advantages</span></a>
+      <a href="#contact" class="nav-link" data-target="contact"><i class="fa-solid fa-paper-plane"></i> <span data-lang="uz">Aloqa</span><span data-lang="ru">Контакты</span><span data-lang="en">Contact</span></a>
+    </nav>
+
+    <div class="sb-bottom">
+      <div class="sb-status"><span class="dot-live"></span><span>CORE ACTIVE</span></div>
+    </div>
+  </aside>
+
+  <!-- CONTENT GRAPH -->
+  <main class="main-container">
+    
+    <!-- HERO SECTION -->
+    <section class="section" id="hero">
+      <div class="section-container">
+        <span class="s-tag">SYSTEM: RESPONSIVE 3D LAYER</span>
+        <h1 class="hero-main-title">
+          <span data-lang="uz">Dizayn <em>Va</em> Xavfsizlik</span>
+          <span data-lang="ru">Дизайн <em>И</em> Безопасность</span>
+          <span data-lang="en">Design <em>Meets</em> Security</span>
+        </h1>
+        <p class="hero-sub">
+          <span data-lang="uz">Fazoaviy 3D setkalar asosida qurilgan interaktiv muhit. Fragmentatsiya effektini ko'rish uchun markazdagi obyektni bosing.</span>
+          <span data-lang="ru">Интерактивная среда, построенная на пространственных 3D-сетках. Нажмите на объект для фрагментации.</span>
+          <span data-lang="en">Interactive environment built with spatial 3D grids. Click directly on the core to trigger fragmentation.</span>
+        </p>
+        <div class="instruction-3d"><i class="fa-solid fa-mouse-pointer"></i> SCROLL OR CLICK OBJECT</div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="section-container">
+        <span class="s-tag">01 // VISUAL IDENTITY</span>
+        <div class="about-split">
+          <div class="image-box">
+            <img src="forportfolio.jpg" alt="Fazliddin Umarkulov">
+          </div>
+          <div class="text-box">
+            <h2 class="split-title">Fazliddin Umarkulov</h2>
+            <table class="profile-table">
+              <tr><td>AGE</td><td>18 / November 21, 2007</td></tr>
+              <tr><td>LOCATION</td><td>Yashnobod, Tashkent</td></tr>
+              <tr><td>STUDENT</td><td>TIUE University</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS TERMINAL -->
+    <section class="section" id="skills">
+      <div class="section-container">
+        <span class="s-tag">02 // TERMINAL STACK</span>
+        <div class="terminal-grid">
+          <div class="term-card">
+            <h3><i class="fa-solid fa-shield-halved"></i> Cyber Security</h3>
+            <p>Kali Linux, BlackArch, Nmap, Sqlmap, Hydra, Hashcat, Cisco Packet Tracer, GNS3, Rufus. Fake Wi-Fi / Evil Twin attacks simulation.</p>
+          </div>
+          <div class="term-card">
+            <h3><i class="fa-solid fa-code"></i> Development & AI</h3>
+            <p>Python, C++, Docker, Vercel, Supabase, Three.js, Ollama, Google AI Studio, Claude API, Jarvis Project Core.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS ARCHIVE -->
+    <section class="section" id="projects">
+      <div class="section-container">
+        <span class="s-tag">03 // ARCHIVES</span>
+        <div class="portfolio-grid">
+          <div class="p-card">
+            <div class="p-num">01</div>
+            <div class="p-name">InnoMind AI</div>
+            <p class="p-desc">Fintech Ideathon (New Uzbekistan University) & Founders Hub Tashkent program startup.</p>
+          </div>
+          <div class="p-card">
+            <div class="p-num">02</div>
+            <div class="p-name">School 21</div>
+            <p class="p-desc">Completed 14-day intensive programming selection matrix in Tashkent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USTUNLIKLAR BO'LIMI (image_e611e2.png asosida) -->
+    <section class="section" id="advantages">
+      <div class="section-container">
+        <span class="s-tag">04 // ADVANTAGES</span>
+        <div class="advantages-layout">
+          <div class="adv-main-card">
+            <div class="adv-icon"><i class="fa-solid fa-handshake"></i></div>
+            <span class="adv-num">ADVANTAGE — 01</span>
+            <h3>Savdo mahorati — 5 yillik haqiqiy natijalar</h3>
+            <p>Chakana savdodagi besh yil faqat raqamlarni emas — xarakter ham shakllantirdi. Jamoa boshqaruvi, mijoz psixologiyasi va asab chidamliligi.</p>
+            <div class="adv-tags"><span>Jamoa boshqaruvi</span><span>Mijozlar bilan munosabat</span><span>Xodimlarni o'qitish</span></div>
+          </div>
+          <div class="adv-side-stack">
+            <div class="adv-sub-card">
+              <div class="adv-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <span class="adv-num">ADVANTAGE — 02</span>
+              <h3>Media marketing va SMM</h3>
+              <p>Kling AI, Leonardo, Midjourney va Premiere Pro orqali savdoni oshiruvchi kontent va media strategiyalar yaratish.</p>
+            </div>
+            <div class="adv-sub-card">
+              <div class="adv-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <span class="adv-num">ADVANTAGE — 03</span>
+              <h3>Raqamli savodxonlik va elektron tijorat</h3>
+              <p>Shopify, ch1nx_shop logistika tizimi, kompyuter muhitlari va hujjatlar bilan professional darajada ishlash.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALOQA BO'LIMI (image_e66ae5.png asosida) -->
+    <section class="section" id="contact">
+      <div class="section-container">
+        <span class="s-tag">05 // CONTACT</span>
+        <div class="contact-split">
+          <div class="contact-left">
+            <h2 class="contact-big-title">Bog'laning</h2>
+            <p class="contact-p">Kiberbezopaslik, AI loyihalari, hamkorlik yoki imkoniyatlar haqida suhbatlashishga tayyorman.</p>
+          </div>
+          <div class="contact-right">
+            <a href="tel:+998886461325" class="contact-method-card">
+              <div class="cm-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="cm-info"><span>TELEFON</span><strong>+998 88 646-13-25</strong></div>
+            </a>
+            <a href="https://t.me/asiloovc" target="_blank" class="contact-method-card">
+              <div class="cm-icon"><i class="fa-brands fa-telegram"></i></div>
+              <div class="cm-info"><span>TELEGRAM</span><strong>@asiloovc</strong></div>
+            </a>
+            <a href="https://www.instagram.com/asiloovc?igsh=dGp3dDhqN2k2eDl5&utm_source=qr" target="_blank" class="contact-method-card">
+              <div class="cm-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="cm-info"><span>INSTAGRAM</span><strong>@asiloovc</strong></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
